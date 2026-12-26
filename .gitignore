@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# 金鑰與密碼
+.streamlit/secrets.toml
+.env
+
+# 不可公開的題庫與筆記
+private/
+~$*
